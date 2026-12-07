@@ -1,8 +1,19 @@
-<img width="378" height="278" alt="image" src="https://github.com/user-attachments/assets/0018211c-87c9-4d12-a14c-902002a11512" />
+˙ ₊ ⊹ ⁺ . ⊹ ˙ ₊ ⊹˙ ₊ ⊹ ⁺ . ⊹ ˙ ₊ ⊹˙ ₊ ⊹ ⁺ . ⊹ ˙ ₊ ⊹˙ ₊ ⊹ ⁺ . ⊹ ˙ ₊ ⊹
+# 𓂃 ⸝⸝ 𝖂𝖊𝖑𝖈𝖔𝖒𝖊 ᵎᵎ
+<img width="717" height="278" alt="image" src="https://github.com/user-attachments/assets/0018211c-87c9-4d12-a14c-902002a11512" />
 
-
-Helloo helloo... im... Kira!! But I also  go by Kirbzy or Kirby tho... This is a wip so.. uh.. stay tuned..?
  
-  .
+⠀    ＞　 ◞ ◞ 　 ⟡　 ◞ ◞ 　 ＜
+# ⿻   ೀ 𝓑𝓐𝓢𝓘𝓒 𝓓𝓝𝓘 !
+<img width="178" height="178" alt="image" src="https://github.com/user-attachments/assets/fdb75435-2ee5-45b2-a399-7b8e5eb4878e" />
 
-<img width="168" height="168" alt="image" src="https://github.com/user-attachments/assets/5a65bde8-0663-43ec-a09c-a0a87100c4fa" />
+
+# ᛝ 𝓑𝓞𝓤𝓝𝓓𝓐𝓡𝓘𝓔𝓢 ՞ ܸ.ˬ.ܸ՞𐦯
+### : ℙ𝕝𝕖𝕒𝕤𝕖 𝕣𝕖𝕤𝕡𝕖𝕔𝕥 𝕞𝕪 𝕓𝕠𝕦𝕟𝕕𝕒𝕣𝕚𝕖𝕤.
+
+- 𝔻𝕠 𝕟𝕠𝕥 𝕔𝕠𝕡𝕪 𝕞𝕪 𝕔𝕙𝕒𝕣𝕒𝕔𝕥𝕖𝕣𝕤 , 𝕚𝕟𝕤𝕡𝕠 𝕚𝕤 𝕗𝕚𝕟𝕖.
+- 𝔻𝕠𝕟'𝕥 𝕔𝕠𝕧𝕖𝕣 𝕞𝕖 𝕦𝕟𝕝𝕖𝕤𝕤 𝕨𝕖'𝕣𝕖 𝕗𝕣𝕚𝕖𝕟𝕕𝕤 , ℂ+ℍ 𝕚𝕤 𝕗𝕚𝕟𝕖
+- 𝕀𝕎ℂ (𝕀𝕟𝕥𝕖𝕣𝕒𝕔𝕥 𝕨𝕚𝕥𝕙 𝕔𝕒𝕦𝕥𝕚𝕠𝕟) 𝕚𝕗 𝕨𝕖 𝕒𝕣𝕖𝕟'𝕥 𝕗𝕣𝕚𝕖𝕟𝕕𝕤 , 𝕀 𝕙𝕒𝕧𝕖 𝕒𝕟𝕘𝕖𝕣 𝕚𝕤𝕤𝕦𝕖𝕤 𝕒𝕟𝕕 𝕀 𝕨𝕚𝕝𝕝 𝕓𝕝𝕠𝕔𝕜 𝕚𝕗 𝕡𝕚𝕤𝕤𝕖𝕕 𝕠𝕗𝕗 - 𝔻𝕠𝕟'𝕥 𝕒𝕤𝕤𝕦𝕞𝕖 𝕨𝕖'𝕣𝕖 𝕔𝕝𝕠𝕤𝕖 𝕒𝕗𝕥𝕖𝕣 𝕒 𝕗𝕖𝕨 𝕚𝕟𝕥𝕖𝕣𝕒𝕔𝕥𝕚𝕠𝕟𝕤.
+- 𝕋𝕠𝕟𝕖 𝕚𝕟𝕕𝕚𝕔𝕒𝕥𝕠𝕣𝕤 𝕒𝕣𝕖 𝕒𝕡𝕡𝕣𝕖𝕔𝕚𝕒𝕥𝕖𝕕!
+- 𝕊𝕋𝕆ℙ. 𝔸𝕊𝕂𝕀ℕ𝔾. 𝕄𝔼. 𝕆𝕌𝕋.
+
