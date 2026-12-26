@@ -1,6 +1,6 @@
 # <p align="center"> 𝚆𝙴𝙻𝙲𝙾𝙼𝙴
-<img width="880" height="550" alt="12_26_2026 3_28_03 PM" src="https://github.com/user-attachments/assets/8cc12c7e-a4a9-4735-9dcf-bbd6354cffb3" />
-<p align="center">creditz to pikcheOwwsa!</p>
+<img width="880" height="550" alt="11f1d9264b1a773b25a4d0e4a96423d9" src="https://github.com/user-attachments/assets/11336838-b3bc-49ee-9905-3dcb16cfea26" />
+<p align="center"> creditz to luka39_luka !
 
 # <p align="center"> 𝔴𝔢𝔪𝔪𝔟𝔲 𝔣𝔦𝔠𝔱𝔨𝔦𝔫 !
 
@@ -19,12 +19,8 @@
 <p align="center">  𝙳𝚘 𝚗𝚘𝚝 𝚌𝚘𝚟𝚎𝚛 𝚖𝚎 𝚞𝚗𝚕𝚎𝚣𝚣 𝚠𝚎'𝚛𝚎 𝚏𝚛𝚒𝚎𝚗𝚍𝚣.
 <p align="center"> 𝙸𝚗𝚝𝚎𝚛𝚊𝚌𝚝 𝚠𝚒𝚝𝚑 𝙲𝙰𝚄𝚃𝙸𝙾𝙽! 𝙴𝚣𝚙𝚎𝚌𝚒𝚊𝚕𝚕𝚢 𝚒𝚏 𝚞𝚛 𝚞𝚗𝚍𝚎𝚛 𝟷𝟹 𝚞𝚗𝚕𝚎𝚣𝚣 𝚠𝚎'𝚛𝚎 𝚌𝚕𝚘𝚣𝚎 𝚏𝚛𝚒𝚎𝚗𝚍𝚣
 <p align="center">  𝚣𝟹𝚡 𝚓𝚘𝚔𝚎𝚣 𝚊𝚛𝚎 𝚘𝚔𝚊𝚢 𝚓𝚞𝚣𝚝 𝚍𝚘𝚗'𝚝 𝚝𝚊𝚔𝚎 𝚒𝚝 𝚝𝚘𝚘 𝚏𝚊𝚛.
-
-  # <p align="center"> ‿̩͙⊱༒︎༻♱༺༒︎⊰‿̩͙
  
-  <img width="880" height="550" alt="3e91b610162febcc562cf78793da57b0" src="https://github.com/user-attachments/assets/309f666d-18b2-448c-ba92-cccb6a98f067" />
-
-
+ # <p align="center"> [**𝒞ℴ𝓁ℴ𝓇 𝒯𝓇ℯℯ !**](https://colormytree.me/2026/01M9AKH5SJYVB9N4SKGCP1PQB8)
 
  
 
