@@ -3,7 +3,10 @@
 
 # <p align="center"> 𝔴𝔢𝔪𝔪𝔟𝔲 𝔣𝔦𝔠𝔱𝔨𝔦𝔫 !
 
-<img src="https://klipy.com/gifs/wemmbu/player" width="400" height="228" title="Wemmbu" frameborder="0" allowfullscreen loading="lazy">/>
+<p align="center"> <img width="412" height="241" alt="347c5ae5f2d05321fff8b7b7547ead4e" src="https://github.com/user-attachments/assets/40d03f55-dc6b-473b-a7ad-5e8d9de4a2c6" />
+
+
+
 
 
 
